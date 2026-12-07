@@ -23,7 +23,7 @@ Building reproducible infrastructure and understanding how systems actually beha
 
 ### Infrastructure & Community
 
-- **[mirrors.nguyenhoang.cloud](https://mirrors.nguyenhoang.cloud)** — Public OSS package mirror in Vietnam serving Arch Linux, Artix Linux, CachyOS (official mirrorlist via [CachyOS-PKGBUILDS#1468](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/1468)), and Termux over Caddy.
+- **[mirrors.nguyenhoang.cloud](https://mirrors.nguyenhoang.cloud)** — Public OSS package mirror in Vietnam serving Arch Linux, Artix Linux, CachyOS, and Termux over Caddy.
 - **[homelab](https://github.com/HoangTheBoss/homelab)** — Self-hosted engineering environment running Proxmox, K3s, Cilium, MetalLB, OpenWrt (VLANs & WireGuard), TrueNAS/Btrfs, Authentik, OpenTofu, and Ansible.
 - **[Uncool](https://github.com/HoangTheBoss/Uncool)** — Early-WIP community-driven, evidence-first knowledge base built with Astro.
 
